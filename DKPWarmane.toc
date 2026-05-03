@@ -1,5 +1,5 @@
 ## Interface: 30300
-## Title: |cff00ccffWIU Loot|r
+## Title: |cff00ccffWipeOut Loot|r
 ## Notes: Comprehensive DKP & Loot Management for WotLK 3.3.5a. Officer admin + Raider read-only modes.
 ## Author: customwowaddon.com/
 ## Version: 1.0.0

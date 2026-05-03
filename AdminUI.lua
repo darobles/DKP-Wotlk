@@ -119,7 +119,7 @@ function ADDON:CreateAdminFrame()
 
     local title = f:CreateFontString(nil, "OVERLAY", "GameFontNormalLarge")
     title:SetPoint("TOP", titleBg, "TOP", 0, -14)
-    title:SetText("|cff00ccffWIU Loot|r — Officer Panel")
+    title:SetText("|cff00ccffWipeOut Loot|r — Officer Panel")
     f.title = title
 
     -- Close button
