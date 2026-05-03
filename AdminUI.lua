@@ -317,13 +317,13 @@ function ADDON:CreatePlayerList()
                                 local oldPoints = MyDKP_DB.Points[name] or 0
                                 MyDKP_DB.Points[name] = nil
                                 
-                                --ADDON:AddHistory({
-                                --    player    = name,
-                                --    delta     = -oldPoints,
-                                --    reason    = "Record Deleted",
-                                --    officer   = UnitName("player"),
-                                --    timestamp = time(),
-                                --})
+                                ADDON:AddHistory({
+                                    player    = name,
+                                    delta     = -oldPoints,
+                                    reason    = "Record Deleted",
+                                    officer   = UnitName("player"),
+                                    timestamp = time(),
+                                })
                                 
                                 if ADDON.BroadcastDKPUpdate then
                                     ADDON:BroadcastDKPUpdate(name, -oldPoints, "Record Deleted")
