@@ -77,7 +77,7 @@ function ADDON:CreateRaiderFrame()
 
     local title = f:CreateFontString(nil, "OVERLAY", "GameFontNormalLarge")
     title:SetPoint("TOP", titleBg, "TOP", 0, -14)
-    title:SetText("|cff00ccffWIU Loot|r")
+    title:SetText("|cff00ccffWipeOut Loot|r")
 
     -- Close button
     local closeBtn = CreateFrame("Button", nil, f, "UIPanelCloseButton")

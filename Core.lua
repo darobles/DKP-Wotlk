@@ -694,7 +694,7 @@ eventFrame:SetScript("OnEvent", function(self, event, ...)
             if DKPWarmane.InitDebugUI then
                 DKPWarmane:InitDebugUI()
             end
-            DKPWarmane:DebugPrint("|cff00ccffWIU Loot|r v" .. DKPWarmane.version .. " loaded. Type |cffffcc00/dkpw|r for commands.")
+            DKPWarmane:DebugPrint("|cff00ccffWipeOut Loot|r v" .. DKPWarmane.version .. " loaded. Type |cffffcc00/dkpw|r for commands.")
         end
 
     -- PLAYER_ENTERING_WORLD fires after loading screens.

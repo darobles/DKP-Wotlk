@@ -5,10 +5,10 @@
 
 ## Addon Metadata
 - **Interface Version**: 30300 (WotLK 3.3.5a)
-- **Title**: WIU Loot
-- **Version**: 1.0.0
+- **Title**: WipeOut
+- **Version**: 1.0.2
 - **SavedVariables**: MyDKP_DB
-- **Author**: customwowaddon.com/
+- **Author**: Pinochet based on customwowaddon.com/
 
 ---
 

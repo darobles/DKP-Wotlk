@@ -133,7 +133,7 @@ end)
 button:SetScript("OnEnter", function(self)
     GameTooltip:SetOwner(self, "ANCHOR_LEFT")
     GameTooltip:ClearLines()
-    GameTooltip:AddLine("|cff00ccffWIU Loot|r", 1, 1, 1)
+    GameTooltip:AddLine("|cff00ccffWipeOut Loot|r", 1, 1, 1)
     GameTooltip:AddLine(" ")
 
     -- Show current DKP

@@ -119,7 +119,7 @@ function ADDON:CreateAdminFrame()
 
     local title = f:CreateFontString(nil, "OVERLAY", "GameFontNormalLarge")
     title:SetPoint("TOP", titleBg, "TOP", 0, -14)
-    title:SetText("|cff00ccffWIU Loot|r — Officer Panel")
+    title:SetText("|cff00ccffWipeOut Loot|r — Officer Panel")
     f.title = title
 
     -- Close button
@@ -317,13 +317,13 @@ function ADDON:CreatePlayerList()
                                 local oldPoints = MyDKP_DB.Points[name] or 0
                                 MyDKP_DB.Points[name] = nil
                                 
-                                --ADDON:AddHistory({
-                                --    player    = name,
-                                --    delta     = -oldPoints,
-                                --    reason    = "Record Deleted",
-                                --    officer   = UnitName("player"),
-                                --    timestamp = time(),
-                                --})
+                                ADDON:AddHistory({
+                                    player    = name,
+                                    delta     = -oldPoints,
+                                    reason    = "Record Deleted",
+                                    officer   = UnitName("player"),
+                                    timestamp = time(),
+                                })
                                 
                                 if ADDON.BroadcastDKPUpdate then
                                     ADDON:BroadcastDKPUpdate(name, -oldPoints, "Record Deleted")
