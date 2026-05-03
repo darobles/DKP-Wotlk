@@ -1,0 +1,38 @@
+## Interface: 30300
+## Title: |cff00ccffWIU Loot|r
+## Notes: Comprehensive DKP & Loot Management for WotLK 3.3.5a. Officer admin + Raider read-only modes.
+## Author: customwowaddon.com/
+## Version: 1.0.0
+## SavedVariables: MyDKP_DB
+## DefaultState: enabled
+
+# =============================================
+# Libraries (must load before addon code)
+# =============================================
+Libs\LibStub\LibStub.lua
+Libs\CallbackHandler-1.0\CallbackHandler-1.0.lua
+Libs\AceComm-3.0\ChatThrottleLib.lua
+Libs\AceComm-3.0\AceComm-3.0.lua
+Libs\AceSerializer-3.0\AceSerializer-3.0.lua
+
+# =============================================
+# Load Order: Foundation first, then UI modules
+# =============================================
+
+# Phase 1: Core data layer & sync protocol
+Bistooltip_wowtbc_bislists.lua
+Core.lua
+Debug.lua
+BiSIndex.lua
+Sync.lua
+TradeTimer.lua
+Tooltip.lua
+TradeAnnounce.lua
+GearScan.lua
+MinimapButton.lua
+
+# Phase 2: UI modules (officer and raider)
+AdminUI.lua
+Import.lua
+Bidding.lua
+RaiderUI.lua
